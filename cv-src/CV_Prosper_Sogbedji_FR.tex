@@ -1,0 +1,116 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[top=0.88cm, bottom=0.88cm, left=1.22cm, right=1.22cm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{sageaccent}{HTML}{1B5E4B}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.7pt}
+\emergencystretch=1.5em
+
+\titleformat{\section}{\small\bfseries\color{sageaccent}\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{4.2pt}{2pt}
+
+\setlist[itemize]{leftmargin=1.25em, itemsep=0.45pt, topsep=1pt, parsep=0pt}
+
+\begin{document}
+\small
+
+% ==================== EN-TETE ====================
+\begin{center}
+    {\Large \textbf{\color{sageaccent}PROSPER SOGBEDJI}} \\[1.5pt]
+    {\normalsize \textbf{Ing\'enieur Logiciel, Data \& IA --- Stage de fin d'\'etudes (5--6 mois, 2027)}} \\[1.5pt]
+    {\footnotesize \'El\`eve-ing\'enieur en derni\`ere ann\'ee (grade Master) $\cdot$ ENSGMM / UNSTIM $\cdot$ Abomey-Calavi / Cotonou, B\'enin} \\
+    {\footnotesize (+229) 65 58 64 86 $\cdot$ \href{mailto:sogbedjiprosper@gmail.com}{sogbedjiprosper@gmail.com} $\cdot$ GitHub : \href{https://github.com/prosper-sogbedji}{github.com/prosper-sogbedji} $\cdot$ LinkedIn : \href{https://linkedin.com/in/prosper-sogbedji}{linkedin.com/in/prosper-sogbedji}}
+\end{center}
+
+% ==================== PROFIL ====================
+\section{Profil}
+\'El\`eve-ing\'enieur en g\'enie math\'ematique et mod\'elisation (sp\'ecialit\'e Mod\'elisation al\'eatoire, statistique et finance), combinant une solide pratique du d\'eveloppement logiciel temps r\'eel (\textbf{Python, Flutter, TypeScript, MQTT, WebSockets, REST}) et une rigueur statistique appliqu\'ee (\textbf{GLM, splines, s\'eries temporelles, XGBoost, PyTorch}). Disponible d\`es \textbf{d\'ebut 2027} pour un stage de fin d'\'etudes de \textbf{5 \`a 6 mois}.
+
+% ==================== COMPETENCES ====================
+\section{Comp\'etences Techniques}
+\begin{itemize}
+    \item \textbf{Logiciel, Mobile \& IoT :} \textbf{Python}, \textbf{TypeScript}, \textbf{Flutter / Dart}, Firebase, API \textbf{REST}, \textbf{MQTT}, \textbf{WebSockets}, ESP32, ERP Cloud, \textbf{Docker}, Git / GitHub.
+    \item \textbf{IA \& Machine Learning :} \texttt{scikit-learn}, \textbf{XGBoost}, Random Forest, Lasso / Ridge, \textbf{PyTorch}, TensorFlow, \textbf{YOLOv8}, validation crois\'ee, calibration.
+    \item \textbf{Statistique \& Mod\'elisation :} GLM et comptage (Poisson, NB, ZIP, ZINB, Hurdle), splines naturelles, analyse de survie, variables instrumentales, panel, s\'eries temporelles (AR--SARIMAX, VAR/VECM, GARCH), g\'eostatistique (\texttt{geoR}), Monte-Carlo, diagnostics (\texttt{DHARMa}, Vuong, Box-Tidwell, VIF).
+    \item \textbf{Data, Simulation \& Reproductibilit\'e :} \textbf{R} (\texttt{glmmTMB}, \texttt{emmeans}, \texttt{geoR}), \texttt{pandas}, \texttt{NumPy}, \texttt{SciPy}, \texttt{statsmodels}, \texttt{SimPy}, \texttt{NetworkX}, \textbf{Streamlit}, \textbf{SQL}, \textbf{QGIS}, \textbf{Quarto}, \textbf{LaTeX}.
+\end{itemize}
+
+% ==================== EXPERIENCES ====================
+\section{Exp\'eriences Professionnelles \& Recherche}
+
+\textbf{Ing\'enieur Stagiaire IA, Mobile, IoT \& Cloud} \hfill \textit{Depuis sept.\ 2026} \\
+\textit{BENJEDDOU Technologie Services --- \`A distance}
+\begin{itemize}
+    \item Conception de modules d'IA et d'interfaces mobiles Flutter connect\'es en temps r\'eel \`a un \textbf{ERP Cloud}.
+    \item Ingestion et traitement de flux de t\'el\'em\'etrie industrielle et capteurs (\textbf{MQTT, WebSockets, REST}).
+\end{itemize}
+
+\vspace{1.6pt}
+\textbf{Stagiaire Data Analyst --- Mod\'elisation du risque forestier} \hfill \textit{Juil.\ -- Ao\^ut 2026} \\
+\textit{Soci\'et\'e Nationale du Bois (SNB / SONAB) --- Cotonou (Encadrant : Cap.\ Daniel Sounou)}
+\begin{itemize}
+    \item Audit qualit\'e sous \textbf{R} d'un inventaire dendrom\'etrique multi-parcelles (donn\'ees terrain, coordonn\'ees GPS) et inf\'erence non param\'etrique sur la parcelle Koto 6b : diam\`etre non discriminant (Wilcoxon $p = 0,707$), hauteur discriminante ($d$ de Cohen $= -0,71$).
+    \item R\'egression logistique \`a \textbf{splines naturelles} retenue face \`a une for\^et al\'eatoire sur-ajust\'ee (\textbf{AUC = 0,815}, sensibilit\'e 77\,\%, sp\'ecificit\'e 94\,\%) ; rapport reproductible \textbf{Quarto / LaTeX} et recommandations pour la collecte terrain.
+\end{itemize}
+
+\vspace{1.6pt}
+\textbf{Analyste Data --- Projet \textit{ClimAdapt-Agri}} \hfill \textit{Depuis 2024} \\
+\textit{Laboratoire LSIMA, ENSGMM / UNSTIM --- Abomey}
+\begin{itemize}
+    \item Harmonisation et nettoyage de plus de \textbf{15\,000 observations g\'eospatiales et m\'et\'eorologiques} (\textbf{Python, QGIS}) et d\'eveloppement de mod\`eles \textbf{XGBoost} pour la pr\'evision des rendements agricoles.
+\end{itemize}
+
+\vspace{1.6pt}
+\textbf{Assistant d'Enseignement en Math\'ematiques (CPGE)} \hfill \textit{Depuis 2024} \\
+\textit{INSPEI / UNSTIM} --- Pr\'eparation de sujets et corrig\'es d\'etaill\'es en LaTeX / Beamer, encadrement p\'edagogique et critique d'expos\'es.
+
+\vspace{1.6pt}
+\textbf{D\'eveloppeur Mobile (Flutter)} \hfill \textit{2023 -- 2025} \\
+\textit{WINNER TECH \& Freelance} --- Mise en production de \textbf{FrikPay} (publi\'ee sur Google Play Store) et \textbf{RentIt} (lead dev, \'equipe de 5, \href{https://github.com/prosper-sogbedji/rentit}{github.com/prosper-sogbedji/rentit}).
+
+% ==================== PROJETS ====================
+\section{Projets S\'electionn\'es}
+
+\textbf{Simulateur Stochastique de Stationnement Intelligent} \hfill \textit{Python (\texttt{SimPy}, \texttt{NetworkX}, \texttt{Streamlit}), ESP32 / \texttt{MQTT}}
+\begin{itemize}
+    \item Simulation \`a \'ev\'enements discrets et allocation optimale sur graphe ($A^*$, Dijkstra), coupl\'ee \`a des capteurs ESP32 et un tableau de bord Streamlit temps r\'eel.
+\end{itemize}
+
+\vspace{1.1pt}
+\textbf{Vision par Ordinateur : D\'etection d'Objets en Vid\'eo (\texttt{YOLOv8} / \texttt{PyTorch})} \hfill \textit{2026 $\cdot$ AfriAI Solutions (Note finale : 16/20)}
+\begin{itemize}
+    \item Calibration de seuils de confiance, analyse quantitative d'erreurs et \'evaluation contr\^ol\'ee avant / apr\`es am\'elioration.
+\end{itemize}
+
+\vspace{1.1pt}
+\textbf{Monographie : Mod\`eles de S\'eries Temporelles, de l'AR au GARCH (63 pages)} \hfill \textit{2026 $\cdot$ LaTeX, Python, GitHub}
+\begin{itemize}
+    \item D\'emonstrations formelles, tests ADF / KPSS, AR--SARIMAX, VAR / VECM, GARCH et \'etude Box-Jenkins sur la s\'erie CO\textsubscript{2} de Mauna Loa.
+\end{itemize}
+
+\vspace{1.1pt}
+\textbf{Risque de D\'efaut de Paiement ($N = 30\,000$) \& \'Etudes Statistiques} \hfill \textit{2025--2026 $\cdot$ R, Python}
+\begin{itemize}
+    \item Cohorte 30\,000 clients (22\,\% de d\'efauts) : s\'election BIC (14 variables, OR $= 4,0$), contr\^oles VIF / Box-Tidwell / Cook, \textbf{AUC = 0,77} face \`a Lasso, Ridge, RF et XGBoost. \'Etudes compl\'ementaires : comptage / exc\`es de z\'eros (NMES1988, arrestations $N = 2\,725$), survie ($N = 7\,032$) et panel (40 pays).
+\end{itemize}
+
+% ==================== FORMATION & DISTINCTIONS ====================
+\section{Formation, Distinctions \& Langues}
+\begin{itemize}
+    \item \textbf{Dipl\^ome d'Ing\'enieur en G\'enie Math\'ematique et Mod\'elisation (grade Master)} --- \textit{ENSGMM / UNSTIM} (2024--2027) $\cdot$ Mod\'elisation al\'eatoire, statistique et finance.
+    \item \textbf{CPGE Math\'ematiques, Physique \& Informatique} --- \textit{INSPEI / UNSTIM} (2022--2024) $\cdot$ \textbf{Major de promotion (1\textsuperscript{er})}.
+    \item \textbf{Distinctions :} \textbf{1\textsuperscript{er} du B\'enin} (parmi 229 candidats africains) au \textit{FlutterFire Summer Camp} (2026) $\cdot$ \textbf{3\textsuperscript{e} place continentale / 21 \'equipes (84,4\,\%)} au hackathon \textit{Flufithon 2026} (Lead Tech \textit{VitalLink}) $\cdot$ Comp\'etition nationale Data Science \textit{CANSD --- Data Afrique Hub} (2025) $\cdot$ Certification Deep Learning \& Vision \textit{AfriAI Solutions} (16/20, sept.\ 2026).
+    \item \textbf{Langues :} Fran\c{c}ais (C2 / maternel) $\cdot$ Anglais professionnel et technique (B2) $\cdot$ Fon, Mina (maternelles).
+\end{itemize}
+
+\end{document}
