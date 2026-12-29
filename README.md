@@ -51,7 +51,7 @@ Vous n’avez **pas** besoin de toucher aux composants React pour mettre à jour
 | Fichier | Rôle |
 | :--- | :--- |
 | `src/data/site.ts` | Identité, monogramme, emails, liens sociaux, chemins PDF CV, `siteUrl`, textes FR/EN |
-| `src/data/projects.ts` | Catalogue (12 projets), études de cas bilingues, `featured` et `demoId` |
+| `src/data/projects.ts` | Catalogue (24 projets), études de cas bilingues, `featured` et `demoId` |
 | `src/data/research.ts` | Étude principale `#research`, barres comparatives, liens secondaires et axes |
 | `src/data/career.ts` | Expériences, formation, distinctions et compétences |
 | `src/data/notes.ts` | Articles du Carnet d’ingénierie (`/blog` et `/en/blog`) |

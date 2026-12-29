@@ -107,6 +107,21 @@ export const RESEARCH_HIGHLIGHT: ResearchHighlight = {
 export const SECONDARY_RESEARCH: SecondaryResearchItem[] = [
   {
     domain: {
+      fr: "Optimisation combinatoire",
+      en: "Combinatorial optimization",
+    },
+    title: {
+      fr: "Recuit simulé · TSP, MKP & Job-Shop",
+      en: "Simulated annealing · TSP, MKP & Job-Shop",
+    },
+    href: "/projects/recuit-simule-optimisation",
+    summary: {
+      fr: "Benchmarks Python réels : SA + réparation à 0,22 % d’écart moyen face au MILP exact sur MKP (40×4), 20/20 succès à l’optimum connu (55) sur Job-Shop ft06, et TSP 45 villes réduit de 643,1 (glouton) à 549,6 (SA 2-opt).",
+      en: "Measured Python benchmarks: repair SA within 0.22% of exact MILP on MKP (40×4), 20/20 hits at known optimum (55) on Job-Shop ft06, and 45-city TSP lowered from 643.1 (greedy) to 549.6 (SA 2-opt).",
+    },
+  },
+  {
+    domain: {
       fr: "Risque & calibration",
       en: "Risk & calibration",
     },
@@ -126,13 +141,13 @@ export const SECONDARY_RESEARCH: SecondaryResearchItem[] = [
       en: "Counts & excess zeros",
     },
     title: {
-      fr: "NMES1988 & dissuasion pénale",
-      en: "NMES1988 & deterrence counts",
+      fr: "Arrestations & dissuasion pénale",
+      en: "Arrests & deterrence counts",
     },
     href: "/projects/modeles-comptage-zeros",
     summary: {
-      fr: "Comparaison rigoureuse de 6 familles (Poisson, NB, ZIP, ZINB, Hurdle) par tests de Cameron-Trivedi, Vuong et DHARMa : distinguer ce qui explique le zéro de ce qui explique la fréquence.",
-      en: "Systematic comparison of 6 count families (Poisson, NB, ZIP, ZINB, Hurdle) via Cameron-Trivedi, Vuong, and DHARMa diagnostics: separating zero-generation from event frequency.",
+      fr: "N = 2 725 (72,3 % de zéros, 7 spécifications sans avgsen) : Cameron-Trivedi (φ̂ = 1,502), Vuong (V_BIC = −2,33), Hurdle-NB meilleur AIC (4 252,44, 1 970 zéros exacts) et ZINB restreint meilleur BIC (4 349,94).",
+      en: "N = 2,725 (72.3% zeros, 7 specs excluding avgsen): Cameron-Trivedi (φ̂ = 1.502), Vuong (V_BIC = −2.33), Hurdle-NB best AIC (4,252.44, exact 1,970 zeros), and restricted ZINB best BIC (4,349.94).",
     },
   },
 ];
