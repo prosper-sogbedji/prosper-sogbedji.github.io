@@ -14,6 +14,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
+  applicationName: SITE_CONFIG.fullName,
+  authors: [{ name: SITE_CONFIG.fullName, url: `${SITE_CONFIG.siteUrl}/` }],
+  creator: SITE_CONFIG.fullName,
   title: {
     default: SITE_CONFIG.copy.fr.metaTitle,
     template: `%s · ${SITE_CONFIG.fullName}`,
@@ -44,32 +47,61 @@ export const metadata: Metadata = {
   alternates: {
     languages: {
       fr: "/",
-      en: "/en",
+      en: "/en/",
     },
   },
 };
 
-const personJsonLd = {
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: SITE_CONFIG.fullName,
-  jobTitle: SITE_CONFIG.role.fr,
-  email: `mailto:${SITE_CONFIG.email}`,
-  url: SITE_CONFIG.siteUrl,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Abomey-Calavi / Cotonou",
-    addressCountry: "BJ",
-  },
-  sameAs: [SITE_CONFIG.githubUrl, SITE_CONFIG.linkedinUrl],
-  alumniOf: [
+  "@graph": [
     {
-      "@type": "CollegeOrUniversity",
-      name: "ENSGMM / UNSTIM Abomey",
+      "@type": "WebSite",
+      "@id": `${SITE_CONFIG.siteUrl}/#website`,
+      url: `${SITE_CONFIG.siteUrl}/`,
+      name: SITE_CONFIG.fullName,
+      alternateName: ["Prosper Sogbedji Portfolio", "prosper-sogbedji.github.io"],
+      description: SITE_CONFIG.copy.fr.metaDescription,
+      inLanguage: ["fr-FR", "en-US"],
+      publisher: { "@id": `${SITE_CONFIG.siteUrl}/#person` },
     },
     {
-      "@type": "CollegeOrUniversity",
-      name: "INSPEI / UNSTIM Abomey",
+      "@type": "Person",
+      "@id": `${SITE_CONFIG.siteUrl}/#person`,
+      name: SITE_CONFIG.fullName,
+      jobTitle: SITE_CONFIG.role.fr,
+      description: SITE_CONFIG.copy.fr.metaDescription,
+      email: `mailto:${SITE_CONFIG.email}`,
+      url: `${SITE_CONFIG.siteUrl}/`,
+      image: `${SITE_CONFIG.siteUrl}/opengraph-image.png`,
+      knowsAbout: [
+        "Data Science",
+        "Machine Learning",
+        "Statistiques",
+        "Intelligence Artificielle",
+        "Python",
+        "R",
+        "Flutter",
+        "TypeScript",
+        "Next.js",
+        "IoT",
+      ],
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Abomey-Calavi / Cotonou",
+        addressCountry: "BJ",
+      },
+      sameAs: [SITE_CONFIG.githubUrl, SITE_CONFIG.linkedinUrl],
+      alumniOf: [
+        {
+          "@type": "CollegeOrUniversity",
+          name: "ENSGMM / UNSTIM Abomey",
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          name: "INSPEI / UNSTIM Abomey",
+        },
+      ],
     },
   ],
 };
@@ -87,7 +119,9 @@ export default function RootLayout({
         </a>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
         />
         {children}
       </body>

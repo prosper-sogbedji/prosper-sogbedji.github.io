@@ -6,9 +6,10 @@ export const metadata: Metadata = {
   title: { absolute: SITE_CONFIG.copy.en.metaTitle },
   description: SITE_CONFIG.copy.en.metaDescription,
   alternates: {
+    canonical: "/en/",
     languages: {
       fr: "/",
-      en: "/en",
+      en: "/en/",
     },
   },
 };
